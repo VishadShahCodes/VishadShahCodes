@@ -16,7 +16,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **[PyLSM](https://github.com/VishadShahCodes/pylsm)** | A crash-safe LSM-tree key-value store built from scratch: write-ahead log, SSTables with bloom filters, leveled compaction. Tested by killing the process mid-write and benchmarked against SQLite. | Python, pytest, GitHub Actions |
-| **[Interlock](https://github.com/VishadShahCodes/interlock)** · [live demo](http://interlock.free.je) | An escrow marketplace where money is released only when buyer and seller both confirm, enforced by a server-side state machine with an audit trail. Team project. | PHP, MySQL, AngularJS |
+| **[Interlock](https://github.com/VishadShahCodes/interlock)** | An escrow marketplace where money is released only when buyer and seller both confirm, enforced by a server-side state machine with an audit trail. | PHP, MySQL, AngularJS |
 | **PD-HalluBench** (research, in progress) | A 150-question benchmark for measuring LLM hallucination on Parkinson's disease clinical knowledge across GPT-4o, Gemini and Llama-3. | Python, LLM APIs |
 
 ### Toolbox
