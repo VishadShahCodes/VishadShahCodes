@@ -1,7 +1,8 @@
 <h1 align="center">Vishad Shah</h1>
 <p align="center">
   B.Tech Computer Science and Engineering student at Indus University, Ahmedabad<br/>
-  Systems, data and applied ML. I like building things from first principles and measuring them.
+  <b>Aspiring Software Developer · AI/ML Engineer · Full-Stack Developer</b><br/>
+  I like building things from first principles and measuring how well they work.
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/vishad-shah-ab77b13b4"><img src="https://img.shields.io/badge/LinkedIn-Vishad%20Shah-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
