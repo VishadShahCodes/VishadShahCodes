@@ -1,105 +1,31 @@
-<div align="center">
-  <h1>Hi 👋 I'm Vishad Shah</h1>
-  <h3>BTech Computer Science Student | Aspiring Data Scientist & AI/ML Engineer</h3>
-</div>
-
----
-
-🎓 **Education**  
-BTech Computer Science  
-Indus University, Ahmedabad  
-
----
-
-## 👨‍💻 About Me
-
-I am a Computer Science undergraduate focused on building **strong programming fundamentals** and developing a solid foundation for a future career in **Data Science and Artificial Intelligence / Machine Learning**.
-
-I use this GitHub to document my **learning journey**, upload **practice code**, and build **concept-based projects** as I grow step by step.
-
----
-
-## 🎯 Career Goals
-
-- Strengthen core programming and problem-solving skills  
-- Build a solid foundation in **Data Science**  
-- Progress towards becoming an **AI/ML Engineer**  
-- Prepare a strong technical profile for **higher studies (MS)**  
-
----
-
-## 🧠 Skills & Technologies
-
-### Programming Languages
-- C  
-- C++  
-- Java  
-- Python  
-
-### Data & Analytics Tools
-- SQL  
-- PL/SQL  
-- Power BI  
-- Tableau  
-
----
-
-## 🛠️ Languages & Tools
-
-<p align="left">
-  <a href="https://www.cprogramming.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.cplusplus.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.java.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.python.org/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.mysql.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.oracle.com/database/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://powerbi.microsoft.com/">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.tableau.com/">
-    <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" width="45" height="45"/>
-  </a>
+<h1 align="center">Vishad Shah</h1>
+<p align="center">
+  B.Tech Computer Science and Engineering student at Indus University, Ahmedabad<br/>
+  Systems, data and applied ML. I like building things from first principles and measuring them.
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishad-shah-ab77b13b4"><img src="https://img.shields.io/badge/LinkedIn-Vishad%20Shah-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vishadshahcodes@gmail.com"><img src="https://img.shields.io/badge/Email-vishadshahcodes%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## 📂 What You'll Find on My GitHub
+### Featured work
 
-- Core programming practice  
-- Python mini-projects  
-- Object-Oriented Programming examples  
-- File handling & CLI-based applications  
-- Gradually improving projects as I learn  
+| Project | What it is | Stack |
+|---|---|---|
+| **[PyLSM](https://github.com/VishadShahCodes/pylsm)** | A crash-safe LSM-tree key-value store built from scratch: write-ahead log, SSTables with bloom filters, leveled compaction. Tested by killing the process mid-write and benchmarked against SQLite. | Python, pytest, GitHub Actions |
+| **[Interlock](https://github.com/VishadShahCodes/interlock)** · [live demo](http://interlock.free.je) | An escrow marketplace where money is released only when buyer and seller both confirm, enforced by a server-side state machine with an audit trail. Team project. | PHP, MySQL, AngularJS |
+| **PD-HalluBench** (research, in progress) | A 150-question benchmark for measuring LLM hallucination on Parkinson's disease clinical knowledge across GPT-4o, Gemini and Llama-3. | Python, LLM APIs |
 
----
+### Toolbox
 
-## 📫 Contact Me
+**Languages:** Python · C · C++ · Java · SQL · PL/SQL · PHP · JavaScript<br/>
+**Data:** MySQL · Oracle · SQLite · Power BI · Tableau<br/>
+**Engineering:** Git · GitHub Actions · pytest · REST APIs
 
-- 📧 Email: **Vishadshahcodes@gmail.com**
-- 🌐 GitHub: **VishadShahCodes**
+### Currently
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VishadShahCodes&show_icons=true&hide_border=true" />
-</div>
-
----
-
-<div align="center">
-  <i>This profile represents my learning journey and will evolve as I grow.</i>
-</div>
+- Learning more about how databases and data pipelines work under the hood
+- Running the live experiments for PD-HalluBench
+- Looking for **internships** in software engineering, data engineering or data science
