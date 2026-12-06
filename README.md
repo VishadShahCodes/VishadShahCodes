@@ -17,7 +17,7 @@
 |---|---|---|
 | **[PyLSM](https://github.com/VishadShahCodes/pylsm)** | A crash-safe LSM-tree key-value store built from scratch: write-ahead log, SSTables with bloom filters, leveled compaction. Tested by killing the process mid-write and benchmarked against SQLite. | Python, pytest, GitHub Actions |
 | **[Interlock](https://github.com/VishadShahCodes/interlock)** | An escrow marketplace where money is released only when buyer and seller both confirm, enforced by a server-side state machine with an audit trail. | PHP, MySQL, AngularJS |
-| **PD-HalluBench** (research, in progress) | A 150-question benchmark for measuring LLM hallucination on Parkinson's disease clinical knowledge across GPT-4o, Gemini and Llama-3. | Python, LLM APIs |
+| **[PD-HalluBench](https://github.com/VishadShahCodes/PD-HalluBench)** | A benchmark of 234 Parkinson's disease exam questions measuring how often free LLMs (Gemini, Llama, Gemma, Qwen) are wrong while sounding sure. All code, raw model outputs and the paper are public. | Python, Ollama, Gemini API |
 
 ### Toolbox
 
@@ -28,5 +28,5 @@
 ### Currently
 
 - Learning more about how databases and data pipelines work under the hood
-- Running the live experiments for PD-HalluBench
+- Getting the PD-HalluBench paper published
 - Looking for **internships** in software engineering, data engineering or data science
