@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 1011px)" srcset="cards/banner-small.svg">
-    <img src="cards/banner.svg" width="814" alt="Vishad Shah. Machine learning, data science and software engineering. Computer Science student at Indus University, Ahmedabad.">
+    <img src="cards/banner.svg" width="814" alt="Vishad Shah. Machine learning and data systems. Computer Science student at Indus University, Ahmedabad.">
   </picture>
 </p>
 
